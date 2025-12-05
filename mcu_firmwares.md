@@ -8,6 +8,8 @@
 | **Factory Complete** | `mynd-factory-complete.hex` | JLink device | Unified hex: bootloader + factory app. |
 | **Factory** | `mynd-factory-update-firmware-mcu.bin` | Drag & drop | Factory firmware for color assignment and tests. Has tshell CLI. EQ/features removed for space. |
 | **Production** | `mynd-update-firmware-mcu.bin` | Drag & drop | Production firmware. Limited tshell CLI (requires UART access). |
+| **RPi Module Complete** | `rpi-mod-complete.hex` | JLink device | Unified hex: bootloader + production app for Raspberry Pi module configuration. |
+| **RPi Module** | `rpi-mod-update-firmware-mcu.bin` | Drag & drop | Production firmware for Raspberry Pi module. Limited tshell CLI (requires UART access). |
 | **ELF** | `mynd`, `mynd-factory` | Debug tools | ELF format for debugging (no bootloader). Use with `JLinkGDBServer` and VSCode Cortex-Debug. |
 
 ---
