@@ -8,88 +8,100 @@
 
 ---
 
-### 0. Prerequisites: Setup Moode OS and Update MYND
+### 1. Set up the SD Card with Moode OS
 
-**a. Set up the SD card with Moode OS**  
 - Use the Raspberry Pi Imager to configure and write the Moode OS image to your SD card  
 - Follow the [Pi Imager Tutorial](https://github.com/moode-player/docs/blob/main/setup_guide.md#5-pi-imager-tutorial) for step-by-step instructions
 
-**b. Update MYND firmware**  
+---
+
+### 2. Update MYND Firmware
+
 - Update MYND with the **RPi Module** firmware binary (`rpi-mod-update-firmware-mcu.bin`) using USB drag & drop  
 - [Perform a Drag & Drop USB Firmware Update](./perform_drag&drop_update)
 
-**c. Physical connection**  
-- Refer to the [mynd-hardware Mynd_BT_SCH.PDF](https://github.com/teufelaudio/mynd-hardware/blob/main/PCB_Schematics/PDF/Mynd_BT_SCH.PDF) schematic and physically connect the Raspberry Pi to the MYND speaker  
+---
+
+### 3. Physical Connection
+
+- Gently remove the bluetooth module from the MYND PCB and refer to the [mynd-hardware Mynd_BT_SCH.PDF](https://github.com/teufelaudio/mynd-hardware/blob/main/PCB_Schematics/PDF/Mynd_BT_SCH.PDF) schematic to physically connect the Raspberry Pi to the MYND speaker  
   ![Raspberry Pi to MYND connection](./images/mynd_rpi_connect.png)
 
 ---
 
-### 1. Open Moode OS Web Interface
+### 4. Install the RPi Link Daemon
+
+- Follow the instructions in the [Mynd RPi Link Daemon README](https://github.com/jomosa24/mynd-firmware/tree/mynd-rpi-moode-os/Projects/Mynd/src/rpi_link/daemon_install) to install the daemon on the Raspberry Pi  
+- The daemon enables bidirectional communication between the MYND speaker MCU and the Raspberry Pi
+
+---
+
+### 5. Open Moode OS Web Interface
 
 - Open the Moode OS web client and select **Configure** from the dropdown menu by clicking the **'m'** in the top right corner  
   ![Moode dropdown menu](./images/moode_m_drop_down_menu.png)
 
 ---
 
-### 2. Navigate to Audio Settings
+### 6. Navigate to Audio Settings
 
 - Select **Audio** from the configuration menu  
   ![Moode config sub menu](./images/moode_config_sub_menu.png)
 
 ---
 
-### 3. Select Generic-I2S Device
+### 7. Select Generic-I2S Device
 
 - Select **Generic-I2S** from the **"Named I2S device"** dropdown menu and reboot the Raspberry Pi  
   ![Moode audio config I2S 2](./images/moode_audio_config_i2s_2.png)
 
 ---
 
-### 4. Configure Output Device
+### 8. Configure Output Device
 
 - After reboot, select **Generic-I2S** from the **"Output device"** dropdown menu  
   ![Moode audio config I2S 1](./images/moode_audio_config_i2s_1.png)
 
 ---
 
-### 5. Configure MPD Sample Rate
+### 9. Configure MPD Sample Rate
 
 - Set the following settings for **MPD sample rate**  
   ![Moode MPD config sample rate](./images/moode_mpd_config_sample_rate.png)
 
 ---
 
-### 6. Setup Moode Hotspot
+### 10. Setup Moode Hotspot
 
 - Setup the Moode hotspot in order to easily access the Raspberry Pi when no configured network is available  
   ![Moode network config hotspot](./images/moode_network_config_hotspot.png)
 
 ---
 
-### 7. Add Radio Stations to Playlist
+### 11. Add Radio Stations to Playlist
 
-- Add radio stations to the default playlist and add the playlist to the queue in order for the station to play automatically after the ready chime (if autoplay is enabled, see step 8)  
+- Add radio stations to the default playlist and add the playlist to the queue in order for the station to play automatically after the ready chime (if autoplay is enabled, see step 12)  
   ![Moode dropdown menu](./images/moode_m_drop_down_menu.png)
 
 ---
 
 ## Optional Configuration
 
-### 8. Enable Ready Chime Script
+### 12. Enable Ready Chime Script
 
 - Enable the Moode **"Ready Script"** to have Moode OS play a sound icon when it has fully booted up  
   ![Moode audio config ready chime](./images/moode_audio_config_ready_chime.png)
 
 ---
 
-### 9. Enable Autoplay
+### 13. Enable Autoplay
 
 - Under **"MPD Options"**, within Audio Settings, enable **"Autoplay after start"**  
   ![Moode audio config MPD](./images/moode_audio_config_mpd.png)
 
 ---
 
-### 10. Enable Moode Renderers
+### 14. Enable Moode Renderers
 
 - Enable Moode **"Renderers"** in order for Bluetooth, Spotify, AirPlay, etc. streaming capability  
   ![Moode renderers config AirPlay](./images/moode_renderers_config_ap.png)  
