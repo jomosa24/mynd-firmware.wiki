@@ -8,10 +8,17 @@
 
 ---
 
-### 0. Update MYND and Physical Connection
+### 0. Prerequisites: Setup Moode OS and Update MYND
 
+**a. Set up the SD card with Moode OS**  
+- Use the Raspberry Pi Imager to configure and write the Moode OS image to your SD card  
+- Follow the [Pi Imager Tutorial](https://github.com/moode-player/docs/blob/main/setup_guide.md#5-pi-imager-tutorial) for step-by-step instructions
+
+**b. Update MYND firmware**  
 - Update MYND with the **RPi Module** firmware binary (`rpi-mod-update-firmware-mcu.bin`) using USB drag & drop  
-  - [Perform a Drag & Drop USB Firmware Update](./perform_drag&drop_update)
+- [Perform a Drag & Drop USB Firmware Update](./perform_drag&drop_update)
+
+**c. Physical connection**  
 - Refer to the [mynd-hardware Mynd_BT_SCH.PDF](https://github.com/teufelaudio/mynd-hardware/blob/main/PCB_Schematics/PDF/Mynd_BT_SCH.PDF) schematic and physically connect the Raspberry Pi to the MYND speaker  
   ![Raspberry Pi to MYND connection](./images/mynd_rpi_connect.png)
 
