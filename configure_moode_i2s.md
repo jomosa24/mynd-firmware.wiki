@@ -1,4 +1,4 @@
-# How to Set Up MYND Speaker with Moode OS for I2S Playback
+# Set Up MYND Speaker with Moode OS for I2S Playback
 
 >This guide explains how to update the MYND speaker firmware, connect it to a Raspberry Pi, and configure Moode OS to enable I2S audio playback.
 
