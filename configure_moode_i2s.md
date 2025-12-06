@@ -80,7 +80,7 @@
 
 ### 11. Add Radio Stations to Playlist
 
-- Add radio stations to the default playlist and add the playlist to the queue in order for the station to play automatically after the ready chime (if autoplay is enabled, see step 12)  
+- Add radio stations to the default playlist and add the playlist to the queue in order for the station to play automatically after the ready chime (if autoplay is enabled, see step 13)  
   ![Moode dropdown menu](./images/moode_m_drop_down_menu.png)
 
 ---
@@ -104,8 +104,8 @@
 ### 14. Enable Moode Renderers
 
 - Enable Moode **"Renderers"** in order for Bluetooth, Spotify, AirPlay, etc. streaming capability  
-  ![Moode renderers config AirPlay](./images/moode_renderers_config_ap.png)  
-  ![Moode renderers config Bluetooth](./images/moode_renderers_config_bt.png)  
+  ![Moode renderers config Bluetooth](./images/moode_renderers_config_bt.png) 
+  ![Moode renderers config AirPlay](./images/moode_renderers_config_ap.png)   
   ![Moode renderers config Spotify](./images/moode_renderers_config_sp.png)
 
 ---
