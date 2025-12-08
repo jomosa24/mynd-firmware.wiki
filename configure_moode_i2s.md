@@ -103,9 +103,7 @@
 
 ### 14. Enable Moode Renderers
 
-- Enable Moode **"Renderers"** in order for Bluetooth, Spotify, AirPlay, etc. streaming capability  
+- Enable Moode **"Renderers"** streaming capability  
   ![Moode renderers config Bluetooth](./images/moode_renderers_config_bt.png) 
-  ![Moode renderers config AirPlay](./images/moode_renderers_config_ap.png)   
-  ![Moode renderers config Spotify](./images/moode_renderers_config_sp.png)
 
 ---
