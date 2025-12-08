@@ -8,6 +8,11 @@
 
 ---
 
+### 0. Read the Release Notes and Download the Required Artifacts
+- https://github.com/jomosa24/mynd-firmware/releases/tag/v0.1.0
+
+---
+
 ### 1. Set up the SD Card with Moode OS
 
 - Use the Raspberry Pi Imager to configure and write the Moode OS image to your SD card  
