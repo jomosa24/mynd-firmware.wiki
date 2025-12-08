@@ -11,14 +11,14 @@
 ### 1. Set up the SD Card with Moode OS
 
 - Use the Raspberry Pi Imager to configure and write the Moode OS image to your SD card  
-- Follow the [Pi Imager Tutorial](https://github.com/moode-player/docs/blob/main/setup_guide.md#5-pi-imager-tutorial) for step-by-step instructions
+  - Follow the [Pi Imager Tutorial](https://github.com/moode-player/docs/blob/main/setup_guide.md#5-pi-imager-tutorial) for step-by-step instructions
 
 ---
 
 ### 2. Update MYND Firmware
 
-- Update MYND with the **RPi Module** firmware binary (`rpi-mod-update-firmware-mcu.bin`) using USB drag & drop  
-- [Perform a Drag & Drop USB Firmware Update](./perform_drag&drop_update)
+- Update MYND with the **RPi Module** firmware binary (`mynd-rpi-mod-update-firmware-mcu.bin`) using USB drag & drop  
+  - [Perform a Drag & Drop USB Firmware Update](./perform_drag&drop_update)
 
 ---
 
@@ -32,7 +32,7 @@
 ### 4. Install the RPi Link Daemon
 
 - Follow the instructions in the [Mynd RPi Link Daemon README](https://github.com/jomosa24/mynd-firmware/tree/mynd-rpi-moode-os/Projects/Mynd/src/rpi_link/daemon_install) to install the daemon on the Raspberry Pi  
-- The daemon enables bidirectional communication between the MYND speaker MCU and the Raspberry Pi
+  - The daemon enables bidirectional communication between the MYND speaker MCU and the Raspberry Pi
 
 ---
 
