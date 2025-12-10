@@ -14,7 +14,7 @@
 - Press and hold **Power** + **Volume Minus** for **8–10 seconds**.
 - Release when the Power LED flashes red periodically.
 - The unit stays in update mode until the update is complete or a hardware reset is performed.<br>
-    <sub>To reset: Hold **Power** + **Plus** + **Minus** for 8–10 seconds.</sub>
+    <sub>To reset: Hold Plus + Minus for 10 seconds. This is a hardware last-resort which will slowly charge up a capacitor if plus and minus are pressed at the same time. After the capacitor is charged, the MCU reset line gets pulled low.</sub>
 
 ---
 
