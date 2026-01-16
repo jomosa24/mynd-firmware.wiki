@@ -2,6 +2,8 @@
 
 >This guide explains how to update the MYND speaker firmware, connect it to a Raspberry Pi, and configure Moode OS to enable I2S audio playback.
 
+>**WARNING:** At this time, performing this modification will disable audio playback via the AUX and USB-C ports. Only bluetooth connections will be available via the Raspberry Pi's Moode OS after proper configuration of the Moode Renderers. 
+
 ---
 
 > **Disclaimer:** This guide is a community-driven project and does not represent an official feature. It is intended for experienced hobbyists with basic knowledge of electronics. The steps described for installing a Raspberry Pi into the MYND speaker are fully reversible and do not require any soldering. While we have not encountered any issues during our own tests, we cannot provide any warranty or accept liability for any damage that may result from following these instructions—whether to the MYND speaker itself or to external components such as the Raspberry Pi. Please check all connections carefully. Incorrectly connected cables may cause hardware damage. You undertake this modification at your own risk. We also cannot guarantee that the modification will work in every case.
