@@ -10,11 +10,13 @@
 
 ## How To Guides
 
+- [**Change MYND into a WiFi Internet Radio Streamer**](./MYNDberry_initial_setup)
+
 - [Build Firmware with GitHub Actions](./build_mynd_with_actions)
 - [Perform a Drag & Drop USB Firmware Update](./perform_drag&drop_update)
+- [Build the USB‑C → FTDI cable for MYND logs and CLI access](./build_usb_c_cli_cable)
 - [Change MYND color displayed in the Teufel Go App](./change_speaker_color)
 - [Use the Command-Line Interface](./use_tshell_cli)
-- [Configure Moode OS for I2S Playback](./configure_moode_i2s)
 
 ## Learn More
 - [MCU Firmwares](./mcu_firmwares)
