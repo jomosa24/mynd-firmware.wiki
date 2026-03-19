@@ -35,10 +35,10 @@ You will need:
 - Review [MYND BT Connector Component Schematic](https://github.com/teufelaudio/mynd-hardware/blob/main/PCB_Schematics/PDF/Mynd_BT_SCH.PDF)
 
 ### Additonal Documentation
-- Mynd RpiLink Daemon  [mynd-firmware/Projects/Mynd/src/tasks/rpi/daemon_install/README.md](https://github.com/teufelaudio/mynd-firmware/Projects/Mynd/src/tasks/rpi/daemon_install/README.md)
-- ActionsLink protobuf protocol internals and extension examples: [mynd-firmware/Projects/Mynd/docs/README_ACTIONSLINK_PROTOCOL.md](https://github.com/teufelaudio/mynd-firmware/Projects/Mynd/docs/README_ACTIONSLINK_PROTOCOL.md)
-- Configure Moode service behavior and defaults: [mynd-firmware/Projects/Mynd/docs/README_CONFIGURE.md](https://github.com/teufelaudio/mynd-firmware/Projects/Mynd/docs/README_CONFIGURE.md)
-- LED patterns and extension examples: [mynd-firmware/Projects/Mynd/src/leds/README.md](https://github.com/teufelaudio/mynd-firmware/Projects/Mynd/src/leds/README.md)
+- Mynd RpiLink Daemon: [mynd-firmware/Projects/Mynd/src/tasks/rpi/daemon_install/README.md](https://github.com/teufelaudio/mynd-firmware/blob/MYNDberry/Projects/Mynd/src/tasks/rpi/daemon_install/README.md)
+- ActionsLink protobuf protocol internals and extension examples: [mynd-firmware/Projects/Mynd/docs/README_ACTIONSLINK_PROTOCOL.md](https://github.com/teufelaudio/mynd-firmware/blob/MYNDberry/Projects/Mynd/docs/README_ACTIONSLINK_PROTOCOL.md)
+- Configure Moode service behavior and defaults: [mynd-firmware/Projects/Mynd/docs/README_CONFIGURE.md](https://github.com/teufelaudio/mynd-firmware/blob/MYNDberry/Projects/Mynd/docs/README_CONFIGURE.md)
+- LED patterns and extension examples: [mynd-firmware/Projects/Mynd/src/leds/README.md](https://github.com/teufelaudio/mynd-firmware/blob/MYNDberry/Projects/Mynd/src/leds/README.md)
 
 #### Production MYND Documentation
 - [User Manual](https://cdn.teufelaudio.com/image/upload/w_100/v1/products/MYND/pdf/Teufel_MYND_UM_DE_V1.3_PD.pdf)
